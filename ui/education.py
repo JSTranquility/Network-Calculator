@@ -1,0 +1,18 @@
+GLOSSARY = {
+    'IPv4': 'Cada dirección tiene 32 bits. Se escribe en cuatro octetos decimales, como 192.168.0.25.',
+    'Subnetting': 'Divide un bloque IPv4 en redes más pequeñas. Los bits de red identifican la subred y los bits restantes identifican sus hosts.',
+    'VLSM': 'Usa máscaras de distinto tamaño dentro de una red base. Busca el bloque mínimo para cada grupo y asigna primero los bloques mayores.',
+    'CIDR': 'El prefijo /n indica cuántos bits pertenecen a la red. Por ejemplo, /24 deja 8 bits de host.',
+    'Máscara de subred': 'Contiene unos para la red y ceros para el host. La operación AND entre una IP y la máscara devuelve la dirección de red.',
+    'Wildcard': 'Es el complemento de la máscara. En una ACL Cisco, cero exige coincidencia y uno permite cualquier valor en ese bit.',
+    'Gateway': 'Dispositivo al que un host envía tráfico destinado a otras redes. La primera IP utilizable es una convención para asignarlo.',
+    'Broadcast': 'Es la última dirección de la subred. Todos los bits de host están en uno.',
+    'DHCP': 'Protocolo que entrega a los clientes una concesión con IP, máscara y opciones como gateway y DNS.',
+    'Pools DHCP': 'Definen la red y opciones de configuración. Cada exclusión reduce las direcciones que el servidor puede conceder.',
+    'Direcciones reservadas': 'En estas calculadoras son IP excluidas del pool, por ejemplo para el gateway y servidores con configuración estática.',
+    'VLAN': 'Separa la conmutación de capa 2 en dominios de broadcast lógicos dentro de la misma infraestructura.',
+    'Puertos Access': 'Pertenecen a una VLAN. Normalmente conectan un equipo final y transmiten tráfico de usuario sin etiqueta.',
+    'Puertos Trunk': 'Transportan varias VLAN en un enlace. 802.1Q etiqueta las tramas de las VLAN, salvo el tráfico sin etiqueta de la VLAN nativa.',
+    'Interfaces SVI': 'Interfaces virtuales de capa 3 asociadas a una VLAN. Pueden servir para administración o como gateway en un switch multicapa.',
+    'Proceso DHCP DORA': 'Discover: el cliente busca servidores. Offer: el servidor ofrece una dirección. Request: el cliente pide la oferta elegida. ACK: el servidor confirma la concesión.',
+}
